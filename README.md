@@ -7,4 +7,8 @@ This project was made by me to have an easy handled card to network and give peo
 
 BOM (Bill of Manufacturing):
 
+The Project:
 <img width="1148" height="1018" alt="Screenshot 2026-12-17 222654" src="https://github.com/user-attachments/assets/bb9f47fd-2c18-4eb1-9233-f1926e09ce1c" />
+<img width="1150" height="1016" alt="Screenshot 2026-12-17 222707" src="https://github.com/user-attachments/assets/fc4b1bfa-9a2d-4e24-bc45-d1e270a03726" />
+<img width="858" height="613" alt="Screenshot 2026-12-17 222727" src="https://github.com/user-attachments/assets/b7753bff-3476-4592-ba71-3b3b494e04b5" />
+<img width="812" height="656" alt="Screenshot 2026-12-17 222745" src="https://github.com/user-attachments/assets/94792f48-81f0-457f-9adb-764f163582ab" />
